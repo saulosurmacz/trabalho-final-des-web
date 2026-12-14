@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho Final</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="cadastro">
+        <h1>Kanban</h1>
+
+        <form id="cadastro-tarefa">
+            <h2>Cadastrar tarefa</h2>
+
+            <label for="titulo">Título:</label>
+            <input type="text" id="titulo" required>
+
+            <label for="descricao">Descrição:</label>
+            <input type="text" id="descricao" required>
+
+            <label for="prioridade">Prioridade:</label>
+            <select name="prioridade" id="prioridade" required>
+                <option value="1">Baixa</option>
+                <option value="2">Média</option>
+                <option value="3">Alta</option>
+            </select>
+
+            <label for="prazo">Prazo:</label>
+            <input type="date" id="prazo" required>
+
+            <button type="submit" id="btn-formulario">Salvar</button>
+        </form>
+    </div>
+
+    <div id="kanban">
+        <h1>Tarefas</h1>
+
+        <div id="tarefas">
+
+            <div id="a-fazer">
+                <h2>A Fazer (<span id="qtd-a-fazer">0</span>)</h2>
+            </div>
+
+            <div id="em-andamento">
+                <h2>Em Andamento (<span id="qtd-em-andamento">0</span>)</h2>
+            </div>
+
+            <div id="concluido">
+                <h2>Concluídas (<span id="qtd-concluido">0</span>)</h2>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="estatisticas">
+        <h2>Distribuição das tarefas</h2>
+
+        <div id="grafico">
+            <canvas id="grafico-kanban"></canvas>
+        </div>
+    </div>
+
+    <button type="button" id="btn-limpar">Limpar</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

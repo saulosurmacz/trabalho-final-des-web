@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+    color: #252a34;
+    padding: 30px;
+}
+
+/* Cadastro */
+
+#cadastro {
+    background-color: white;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+#cadastro h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #293449;
+}
+
+#cadastro h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select {
+    padding: 11px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #8ba9e8;
+    border-color: transparent;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #4169e1;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #3154bd;
+}
+
+/* Kanban */
+
+#kanban {
+    max-width: 1200px;
+    margin: auto;
+}
+
+#kanban > h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#tarefas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Colunas */
+
+#a-fazer, #em-andamento, #concluido {
+    min-height: 300px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* A Fazer */
+
+#a-fazer {
+    background-color: #dce9ff;
+    border-top: 5px solid #3975d7;
+}
+
+#a-fazer h2 {
+    color: #285ba9;
+}
+
+/* Em Andamento */
+
+#em-andamento {
+    background-color: #fff0d9;
+    border-top: 5px solid #e99a32;
+}
+
+#em-andamento h2 {
+    color: #b56b12;
+}
+
+/* Concluído */
+
+#concluido {
+    background-color: #dff5e7;
+    border-top: 5px solid #38a169;
+}
+
+#concluido h2 {
+    color: #237847;
+}
+
+/* Títulos das colunas */
+
+#a-fazer h2, #em-andamento h2, #concluido h2 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+/* Cartões */
+
+#a-fazer > div,
+#em-andamento > div,
+#concluido > div {
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    overflow-wrap: anywhere;
+}
+
+#a-fazer > div {
+    border-left: 5px solid #3975d7;
+}
+
+#em-andamento > div {
+    border-left: 5px solid #e99a32;
+}
+
+#concluido > div {
+    border-left: 5px solid #38a169;
+}
+
+#a-fazer h3,
+#em-andamento h3,
+#concluido h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#a-fazer p,
+#em-andamento p,
+#concluido p {
+    font-size: 14px;
+    color: #626b78;
+    margin-top: 7px;
+}
+
+/* Botões dos cartões */
+
+#a-fazer button,
+#em-andamento button,
+#concluido button {
+    margin-top: 10px;
+    margin-right: 4px;
+    padding: 8px;
+    font-size: 12px;
+}
+
+#a-fazer button:nth-of-type(2),
+#em-andamento button:nth-of-type(2),
+#concluido button:nth-of-type(2) {
+    background-color: #dc4545;
+}
+
+#a-fazer button:nth-of-type(2):hover,
+#em-andamento button:nth-of-type(2):hover,
+#concluido button:nth-of-type(2):hover {
+    background-color: #b92e2e;
+}
+
+/* Gráfico */
+
+#estatisticas {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+#estatisticas h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#grafico {
+    max-width: 350px;
+    margin: auto;
+}
+
+/* Botão limpar */
+
+#btn-limpar {
+    display: block;
+    margin: 30px auto;
+    background-color: #dc4545;
+}
+
+#btn-limpar:hover {
+    background-color: #b92e2e;
+}
+
+/* Responsividade */
+
+@media (max-width: 800px) {
+    #tarefas {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 15px;
+    }
+
+    #cadastro {
+        padding: 20px;
+    }
+}
